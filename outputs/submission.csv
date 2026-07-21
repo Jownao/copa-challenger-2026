@@ -1,0 +1,65 @@
+year,match_id,prediction,prediction_label,home_team,away_team,actual_home_score,actual_away_score,actual_result,correct
+2022,1,-1,Away Win,Argentina,France,3,3,0,0
+2022,2,0,Draw,Croatia,Morocco,2,1,1,0
+2022,3,1,Home Win,France,Morocco,2,0,1,1
+2022,4,-1,Away Win,Argentina,Croatia,3,0,1,0
+2022,5,-1,Away Win,Morocco,Portugal,1,0,1,0
+2022,6,-1,Away Win,England,France,1,2,-1,1
+2022,7,0,Draw,Croatia,Brazil,1,1,0,1
+2022,8,1,Home Win,Netherlands,Argentina,2,2,0,0
+2022,9,1,Home Win,Morocco,Spain,0,0,0,0
+2022,10,0,Draw,Portugal,Switzerland,6,1,1,0
+2022,11,0,Draw,Japan,Croatia,1,1,0,1
+2022,12,1,Home Win,Brazil,Korea Republic,4,1,1,1
+2022,13,0,Draw,France,Poland,3,1,1,0
+2022,14,1,Home Win,England,Senegal,3,0,1,1
+2022,15,1,Home Win,Netherlands,United States,3,1,1,1
+2022,16,0,Draw,Argentina,Australia,2,1,1,0
+2022,17,-1,Away Win,Korea Republic,Portugal,2,1,1,0
+2022,18,-1,Away Win,Ghana,Uruguay,0,2,-1,1
+2022,19,-1,Away Win,Cameroon,Brazil,1,0,1,0
+2022,20,-1,Away Win,Serbia,Switzerland,2,3,-1,1
+2022,21,-1,Away Win,Canada,Morocco,1,2,-1,1
+2022,22,-1,Away Win,Croatia,Belgium,0,0,0,0
+2022,23,-1,Away Win,Costa Rica,Germany,2,4,-1,1
+2022,24,1,Home Win,Japan,Spain,2,1,1,1
+2022,25,-1,Away Win,Australia,Denmark,1,0,1,0
+2022,26,-1,Away Win,Tunisia,France,1,0,1,0
+2022,27,-1,Away Win,Saudi Arabia,Mexico,1,2,-1,1
+2022,28,-1,Away Win,Poland,Argentina,0,2,-1,1
+2022,29,-1,Away Win,Ecuador,Senegal,1,2,-1,1
+2022,30,1,Home Win,Netherlands,Qatar,2,0,1,1
+2022,31,1,Home Win,IR Iran,United States,0,1,-1,0
+2022,32,-1,Away Win,Wales,England,0,3,-1,1
+2022,33,-1,Away Win,Cameroon,Serbia,3,3,0,0
+2022,34,1,Home Win,Korea Republic,Ghana,2,3,-1,0
+2022,35,1,Home Win,Brazil,Switzerland,1,0,1,1
+2022,36,-1,Away Win,Portugal,Uruguay,2,0,1,0
+2022,37,1,Home Win,Japan,Costa Rica,0,1,-1,0
+2022,38,1,Home Win,Belgium,Morocco,0,2,-1,0
+2022,39,1,Home Win,Croatia,Canada,4,1,1,1
+2022,40,1,Home Win,Spain,Germany,1,1,0,0
+2022,41,1,Home Win,Tunisia,Australia,0,1,-1,0
+2022,42,1,Home Win,Poland,Saudi Arabia,2,0,1,1
+2022,43,-1,Away Win,France,Denmark,2,1,1,0
+2022,44,-1,Away Win,Argentina,Mexico,2,0,1,0
+2022,45,1,Home Win,Wales,IR Iran,0,2,-1,0
+2022,46,-1,Away Win,Qatar,Senegal,1,3,-1,1
+2022,47,1,Home Win,Netherlands,Ecuador,1,1,0,0
+2022,48,0,Draw,England,United States,0,0,0,1
+2022,49,1,Home Win,Switzerland,Cameroon,1,0,1,1
+2022,50,1,Home Win,Uruguay,Korea Republic,0,0,0,0
+2022,51,1,Home Win,Portugal,Ghana,3,2,1,1
+2022,52,1,Home Win,Brazil,Serbia,2,0,1,1
+2022,53,-1,Away Win,Morocco,Croatia,0,0,0,0
+2022,54,1,Home Win,Germany,Japan,1,2,-1,0
+2022,55,1,Home Win,Spain,Costa Rica,7,0,1,1
+2022,56,1,Home Win,Belgium,Canada,1,0,1,1
+2022,57,1,Home Win,Argentina,Saudi Arabia,1,2,-1,0
+2022,58,1,Home Win,Denmark,Tunisia,0,0,0,0
+2022,59,0,Draw,Mexico,Poland,0,0,0,1
+2022,60,1,Home Win,France,Australia,4,1,1,1
+2022,61,0,Draw,England,IR Iran,6,2,1,0
+2022,62,-1,Away Win,Senegal,Netherlands,0,2,-1,1
+2022,63,0,Draw,United States,Wales,1,1,0,1
+2022,64,0,Draw,Qatar,Ecuador,0,2,-1,0

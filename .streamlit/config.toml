@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+
+# Paleta FIFA 2026: azul marinho profundo + dourado + vermelho carmesim
+primaryColor       = "#C9A84C"      # dourado FIFA 2026
+backgroundColor    = "#04111F"      # azul marinho ultra-profundo
+secondaryBackgroundColor = "#081A2E"  # azul marinho levemente mais claro
+textColor          = "#E8EDF3"      # branco suave
+font               = "sans serif"
